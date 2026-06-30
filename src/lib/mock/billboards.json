@@ -1,0 +1,38 @@
+[
+  {
+    "id": "GH-ACC-0001",
+    "title": "Accra Central Billboard",
+    "description": "Prime location on Liberation Road in Accra, high traffic visibility.",
+    "city": "Accra",
+    "location": "Liberation Road",
+    "size": "12m × 4m",
+    "type": "LED",
+    "price": 3500,
+    "available": true,
+    "image": "/images/billboard1.jpg"
+  },
+  {
+    "id": "GH-KUM-0002",
+    "title": "Kumasi Downtown Billboard",
+    "description": "Located opposite Kwame Nkrumah St, great exposure.",
+    "city": "Kumasi",
+    "location": "Opposite Kwame Nkrumah St",
+    "size": "10m × 3m",
+    "type": "Digital",
+    "price": 2800,
+    "available": false,
+    "image": "/images/billboard2.jpg"
+  },
+  {
+    "id": "GH-TEM-0003",
+    "title": "Tamale Market Billboard",
+    "description": "Strategic spot on Mawuli Road, ideal for local businesses.",
+    "city": "Tamale",
+    "location": "Mawuli Road",
+    "size": "8m × 2m",
+    "type": "Static",
+    "price": 2000,
+    "available": true,
+    "image": "/images/billboard3.jpg"
+  }
+]

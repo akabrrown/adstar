@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #F97316;
+  --color-brand-orange-dark: #C2410C;
+  --color-brand-orange-light: #FED7AA;
+  --color-white: #FFFFFF;
+  --color-ink: #111111;
+  --color-ink-muted: #6B7280;
+  --color-surface: #F9FAFB;
+  --color-border: #E5E7EB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-geist-sans), system-ui, sans-serif;
+  }
+  body {
+    @apply bg-white text-ink;
+  }
+}
